@@ -4,7 +4,7 @@
 
 [DCT algorithm presentation](http://c.csie.org/~itct/slide/DCT_larry.pdf) - not very detailed.
 
-I haven't found the exact article about DCT, but here are two which looks similar:
+I haven't found the original article about DCT which was shown to us, but here are two which looks similar:
 * [FAST MULTIPLIERLESS APPROXIMATION OF THE DCT](https://pdfs.semanticscholar.org/44e0/0a04aa944d1d20531326faae10a23e2e209d.pdf)
 * [The BinDCT: FAST MULTIPLIERLESS APPROXIMATION
 OF THE DCT](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.41.8531&rep=rep1&type=pdf)
