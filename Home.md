@@ -2,6 +2,8 @@
 
 [VESA DMT standart](http://gfiles.chinaaet.com/crazybingo/group/20170606/334-6363235373199427985140055.pdf)
 
+[DCT algorithm presentation](http://c.csie.org/~itct/slide/DCT_larry.pdf) - not very detailed.
+
 I haven't found the exact article about DCT, but here are two which looks similar:
 * [FAST MULTIPLIERLESS APPROXIMATION OF THE DCT](https://pdfs.semanticscholar.org/44e0/0a04aa944d1d20531326faae10a23e2e209d.pdf)
 * [The BinDCT: FAST MULTIPLIERLESS APPROXIMATION
